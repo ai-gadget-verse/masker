@@ -1,3 +1,6 @@
+# Claude Code ローカル専用ファイル（開発者情報・進捗・引き継ぎ等）
+CLAUDE.md
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
