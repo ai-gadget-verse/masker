@@ -2,10 +2,19 @@
 """masker - テキストデータ内の個人情報・機密情報をマスキングするCLIツール"""
 
 import argparse
+import io
 import os
 import re
 import sys
 from collections import defaultdict
+
+# PyInstaller exe環境でstdout/stderrがUTF-8になるよう強制設定
+# 通常のPython実行（pytestを含む）には影響しない
+if getattr(sys, "frozen", False):
+    if hasattr(sys.stdout, "buffer"):
+        sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+    if hasattr(sys.stderr, "buffer"):
+        sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding="utf-8", errors="replace")
 
 VERSION = "0.1.0"
 
