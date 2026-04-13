@@ -12,6 +12,8 @@
 
 [Releases](../../releases) から最新の `masker.exe` をダウンロードしてください。
 
+> **動作環境**: `masker.exe` は **Windows 専用**です。Mac・Linux では `python src/masker.py` で直接実行してください。
+
 > **アンチウイルスの誤検知について**
 > PyInstallerで生成したexeはアンチウイルスソフトに誤検知されることがあります。
 > このリポジトリでソースコードを公開しているため、内容を確認したうえでご使用ください。
